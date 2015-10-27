@@ -1,5 +1,9 @@
 # Welcome to the CivSentinel wiki!
 
+## Terms of use:
+
+You agree not to abuse this system, attempt to hack, overload or generally disrupt it. You agree not to post filthy scat as bounty evidence. You agree not to be a dick. You understand that being a dick will result in being banned from the service, a bounty being placed and your head and possibly having the incident referred to the CivCraft mods if any breach of the CivCraft TOS are made. You understand and accept that I (as the author and admin) will be the sole judge and jury of what constitutes 'being a dick'. This software is provided free and as-is, please respect that. You are of course, totally free to take this software, clone it and reuse it, providing you adhere to the terms of the MIT licence within.
+
 ## Commands:
 
 ### Place a bounty
