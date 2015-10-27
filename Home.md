@@ -1,4 +1,4 @@
-# Welcome to the CivSentinel wiki!
+# CivSentinel - a snitch bot and bounty system
 
 ## Terms of use:
 
