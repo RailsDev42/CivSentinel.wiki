@@ -8,9 +8,13 @@ You agree not to abuse this system, attempt to hack, overload or generally disru
 ## Commands:
 
 ### Place a bounty
-<amount>d bounty <PlayerIGN>
+
+    <amount>d bounty <PlayerIGN>
+
 Places a diamond bounty on the specified player. Note that the d is mandatory (only diamonds are accepted), altough the amount can be zero.
+
 Examples:
+
     10d bounty ttk2
     0d bounty PappaPound
 
