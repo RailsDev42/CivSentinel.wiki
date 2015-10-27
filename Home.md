@@ -1,4 +1,4 @@
-# CivSentinel - a snitch bot and bounty system
+# CivSentinel - place bounties and find criminals in CivCraft
 
 ## Terms of use:
 
