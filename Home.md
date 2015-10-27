@@ -1,4 +1,5 @@
-# CivSentinel - place bounties and find criminals in CivCraft
+# CivSentinel
+Place bounties and find criminals in CivCraft
 
 ## Terms of use:
 
