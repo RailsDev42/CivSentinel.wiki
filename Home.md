@@ -68,7 +68,7 @@ You are encouraged to find out if other players would like to be paid reparation
 
 TODO
 
-# Future imorovements
+# Future improvements
 
 TODO: Moderation feature so slack channel mods can moderate bounties and ban players who abuse the system.
 
