@@ -26,6 +26,12 @@ Examples:
     10d bounty ttk2
     0d bounty PappaPound
 
+### provide proof for your bounty
+
+    proof <PlayerIGN> <link>
+
+The link can be a link to either a reddit post or an imgur picture or album. Anything else will be rejected, for the browsing safety of the end user. If you attempt to subvert this in any way or link to unsuitable content, you will be banned, reported and banished to the Chinese Hell of everyone talking on their phones in the cinema. You may post an issue requesting a moderated site be added to this list and I'll consider it.
+
 ### Drop a bounty
 
     drop bounty <PlayerIGN>
@@ -52,4 +58,3 @@ TODO: eventually I may make the system let bounties expire (move from 'claimed t
 
 
 More to come.
-
