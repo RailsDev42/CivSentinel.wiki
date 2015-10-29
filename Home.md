@@ -56,9 +56,21 @@ TODO: this command will also inform the claimants that the player has been pearl
 
 Closes your bounty for this player. Signifying that the player is locked in a vault. This only updates *your* bounty, so if the criminal escapes or leaves your custody and has other bounties in the 'claimed' state, they will still trigger snitch alerts on the bounty network.
 
+## Releasing a player
+
+    close <PlayerIGN>
+
+Closes your bounty on this player but keeps the details on file for others to see. This player will not trigger any snitch alerts on the bounty network because of your bounty, but may do so if they have any other bounties on them that have yet to be closed or dropped.
+
+You are encouraged to find out if other players would like to be paid reparations or sentence your captive before freeing them. You can do so via the search commands.
+
+# Search commands
+
+TODO
+
+# Future imorovements
 TODO: at some point, I will add a lookup feature so people can find out who jailed a player (in order to arrange a trial, pay reparations, bribe, etc).
 
 TODO: eventually I may make the system let bounties expire (move from 'claimed to expired') after a player is caught, if nobody renews it. This may still trigger alerts but with a different message.
-
 
 More to come.
