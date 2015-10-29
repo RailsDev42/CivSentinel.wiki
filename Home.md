@@ -30,19 +30,26 @@ Examples:
 
     drop bounty <PlayerIGN>
 
-Drops the bounty you placed on the player specified.
+Drops your bounty you placed on the player specified, effectively declaring the bounty invalid. This wipes the slate clean and forgives the player. Do not use this option after paying a bounty hunter for receipt of a pealed player, instead use 'jailed'.
 
 ### Claim capture of a player
 
     claim capture <PlayerIGN>
 
-Claim capture of the player once you've pearled them. Claiming a bounty changes it's status from 'active' to 'claimed'. This does not stop the snitch network from detecting criminals and bounty hunters are still within their rights to pearl a player who is registered as 'claimed' and running about in the overworld (it should be assumed that the player has either escaped imprisonment or that the claim was false).
-
-TODO: eventually the system will let bounties expire after a player is caught, after a period of time if nobody renews it.
+Claim capture of the player once you've pearled them. Claiming a bounty changes it's status from 'active' to 'claimed' for all bounties on the offender. However, this does *not* stop the snitch network from detecting criminals and bounty hunters are still within their rights to pearl a player who is registered as 'claimed' and running about in the overworld (it should be assumed that the player has either escaped imprisonment or that the claim was false). The responsibility lies with the criminal to ensure all their claims are paid up before they're released.
 
 TODO: this command will also inform the claimants that the player has been pearled, making it easier for you to handle handing it over for your reward.
 
+## Claim ownership of a player's pearl
+
+    jailed <PlayerIGN>
+
+Closes your bounty for this player. Signifying that the player is locked in a vault. This only updates *your* bounty, so if the criminal escapes or leaves your custody and has other bounties in the 'claimed' state, they will still trigger snitch alerts on the bounty network.
+
+TODO: at some point, I will add a lookup feature so people can find out who jailed a player (in order to arrange a trial, pay reparations, bribe, etc).
+
+TODO: eventually I may make the system let bounties expire (move from 'claimed to expired') after a player is caught, if nobody renews it. This may still trigger alerts but with a different message.
+
 
 More to come.
-
 
