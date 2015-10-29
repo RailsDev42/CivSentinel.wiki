@@ -38,7 +38,7 @@ Drops your bounty you placed on the player specified, effectively declaring the 
 
 Claim capture of the player once you've pearled them. Claiming a bounty changes it's status from 'active' to 'claimed' for all bounties on the offender. However, this does *not* stop the snitch network from detecting criminals and bounty hunters are still within their rights to pearl a player who is registered as 'claimed' and running about in the overworld. **This is to stop criminals from claiming each other's bounties as a way to escape detection.** It should be assumed that the player has either escaped imprisonment or that the capture claim was fake. The responsibility lies with the criminal to **ensure all their claims are paid up before they're released.**
 
-TODO: this command will also inform the claimants that the player has been pearled, making it easier for you to handle handing it over for your reward.
+TODO: this command will also inform the claimants that the player has been pearled, making it easier for you to handle handing it over for your reward, organising extradition, etc.
 
 ## Claim ownership of a player's pearl
 
