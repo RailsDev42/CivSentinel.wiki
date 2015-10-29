@@ -26,6 +26,8 @@ Examples:
     10d bounty ttk2
     0d bounty PappaPound
 
+TODO: if you already have a bounty on someone and you use this command, the only thing that should happen is the bounty amount will be updated unless the bounty has already been claimed, in which case the system should reject the request.
+
 ### provide proof for your bounty
 
     proof <PlayerIGN> <link>
