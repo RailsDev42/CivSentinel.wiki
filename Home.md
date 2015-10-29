@@ -34,6 +34,8 @@ TODO: if you already have a bounty on someone and you use this command, the only
 
 The link can be a link to either a reddit post or an imgur picture or album. Anything else will be rejected, for the browsing safety of the end user. If you attempt to subvert this in any way or link to unsuitable content, you will be banned, reported and banished to the Chinese Hell of everyone talking on their phones in the cinema. You may post an issue requesting a moderated site be added to this list and I'll consider it.
 
+You can also use the proof link to link to a reddit post where you provide further useful information and terms of capture, such as 'payment will be made in instalments providing the bounty hunter keeps the criminal locked away in their own vault', for instance.
+
 ### Drop a bounty
 
     drop bounty <PlayerIGN>
