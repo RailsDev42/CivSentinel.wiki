@@ -69,6 +69,9 @@ You are encouraged to find out if other players would like to be paid reparation
 TODO
 
 # Future imorovements
+
+TODO: Moderation feature so slack channel mods can moderate bounties and ban players who abuse the system.
+
 TODO: at some point, I will add a lookup feature so people can find out who jailed a player (in order to arrange a trial, pay reparations, bribe, etc).
 
 TODO: eventually I may make the system let bounties expire (move from 'claimed to expired') after a player is caught, if nobody renews it. This may still trigger alerts but with a different message.
